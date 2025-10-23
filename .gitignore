@@ -1,0 +1,8 @@
+*.tar
+*.zip
+node_modules/
+__pycache__/
+*.pyc
+.env
+*.db
+.idea/
